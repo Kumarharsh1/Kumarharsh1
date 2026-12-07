@@ -42,7 +42,7 @@ I'm a **Data Scientist and AI/ML engineer** with an **M.Tech in Data Science fro
 <div align="center"><img src="assets/b-stack.svg" alt="Tech Stack" width="100%"/></div>
 
 <div align="center">
-<img src="assets/orbit.svg" alt="Animated orbit of my tech stack around an AI and ML core" width="85%"/>
+<img src="assets/C-honeycomb.svg" alt="Animated orbit of my tech stack around an AI and ML core" width="85%"/>
 </div>
 
 **Languages & Databases**
