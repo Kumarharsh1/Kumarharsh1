@@ -90,7 +90,6 @@ I'm a **Data Scientist and AI/ML engineer** with an **M.Tech in Data Science fro
 | Project | What I built | Links |
 |---|---|---|
 | **RAG-Enhanced Multi-Agent AI for Plant Disease Detection**<br/>*(M.Tech Dissertation, IIIT Bhopal)* | A no-code multi-agent framework on the **AgentX** platform with three LLM agents (**Biodiversity, Climate, Restoration**) in a sequential orchestration pipeline. The agents are grounded with **RAG** over FAO, ICAR-IIWBR, IMD, IUCN and GBIF sources, and use real-time **NASA POWER API** weather data. **90% disease-identification accuracy** in a pilot on wheat images (Stripe Rust, Fusarium Head Blight); full reports in about 3–4 minutes.<br/>`AgentX` `RAG` `LLM Agents` `NASA POWER API` | [📄 Dissertation](https://drive.google.com/file/d/1NamZLkaSBMUvx3ONG_7smWHqsh5R__x4/view?usp=drivesdk) · [🚀 Eco Analyzer App](https://eco-analyzer-66784065.base44.app/NewAnalysis) |
-| **Project Prakriti: Hybrid AI for Climate & Biodiversity Restoration** | Multi-agent system (Climate, Biodiversity, Restoration) for ecological planning, with data analysis and visualization for sustainability use cases.<br/>`Python` `Groq API` `IBM WatsonX` `Pandas` `Seaborn` `Matplotlib` | [📓 Kaggle Notebook](https://www.kaggle.com/code/kumarharsh001/project-prakriti-hybrid-ai-restoration) |
 
 ### 🤖 Generative AI & NLP
 
