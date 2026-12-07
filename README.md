@@ -1,301 +1,223 @@
-# 👋 Hi, I'm Kumar Harsh
+<div align="center">
 
- **M.Tech Data Science @ IIIT Bhopal ** |  **Ex-Data Analyst @ L&T Hydrocarbon Energy**
- **Software Developer | AI Engineer | Data Scientist | SYSTEM DESIGNER | Full-Stack Developer**
- **Building Scalable AI Solutions & Software Systems for Real-World Impact**
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Kumar%20Harsh&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Data%20Scientist%20%7C%20AI%20%26%20ML%20Engineer%20%7C%20Full-Stack%20Developer&descSize=20&descAlignY=58" alt="Kumar Harsh" width="100%"/>
+
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=2C7BE5&center=true&vCenter=true&width=760&lines=M.Tech+Data+Science+%40+IIIT+Bhopal;Building+RAG+%26+Multi-Agent+AI+systems;ML+models+deployed+as+real+apps+and+APIs;25%2B+live+projects+%E2%80%94+all+with+demos" alt="Typing animation"/></a>
+
+<br/>
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-All%20Live%20Demos-2C5364?style=for-the-badge&logo=netlify&logoColor=white)](https://kumarharsh-portfolio.netlify.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kumar-harsh-6ab195241)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kh949118@gmail.com)
+[![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/kumarharsh001)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/kumarharsh11/)
+
+![Open to work](https://img.shields.io/badge/%F0%9F%9F%A2%20Open%20to%20work-Data%20Scientist%20%7C%20ML%20Engineer%20%7C%20AI%20Engineer%20%7C%20Data%20Analyst-brightgreen?style=flat-square)
+
+</div>
 
 ---
 
-##  Professional Summary
+## 👋 About Me
 
-**Software Developer & Data Scientist** with expertise in **statistical modeling**, **machine learning**, and **full-stack software engineering**. Experienced in building **enterprise-grade applications** and **predictive models** using **Python**, **Java**, **JavaScript**, **SQL**, and modern development frameworks. Proficient in **system architecture**, **data analysis**, **feature engineering**, and **business intelligence**. Demonstrated ability to develop **scalable, insightful solutions** with focus on **performance optimization**, **code quality**, and **production deployment**.
+I'm a **Data Scientist and AI/ML engineer** with an **M.Tech in Data Science from IIIT Bhopal** and a **B.Tech in Mechanical Engineering**. I build machine learning models, computer vision systems and LLM-powered agents, and I ship them as **working apps and REST APIs** that anyone can try.
 
-**Technical Focus:** Machine Learning & Deep Learning | Generative AI & Multi-Agent Systems | Full-Stack Development | Data Engineering & MLOps
+- 🔬 **Research:** RAG-enhanced multi-agent AI for wheat disease detection (M.Tech dissertation)
+- 🤖 **Focus areas:** Machine Learning · Computer Vision · Generative AI & Agents · Statistics · Data Visualization
+- 🏗️ **Background:** Design Engineer at Larsen & Toubro (offshore structures), which gave me engineering rigor and a habit of clear documentation
+- 🚀 **How I work:** idea → model → deployed demo, with a live link for every project below
 
 ---
 
-## 📊 Technical Skills
+## 🛠️ Tech Stack
 
-### **Programming & Databases**
+**Languages & Databases**
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-
-### **Software Development**
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-
-### **Machine Learning & AI**
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-
-### **Databases & Cloud**
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white)
 
-### **DevOps & Tools**
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
-![Apache Spark](https://img.shields.io/badge/Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
+**Machine Learning, Deep Learning & GenAI**
 
-### **BI & Visualization**
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini%20API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+
+**Backend, Web & Deployment**
+
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+**Data Engineering, Cloud & BI**
+
+![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white)
+![Spark](https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![GCP](https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
+![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
 
 ---
 
-## 🏆 Featured Projects
+## 🏆 Projects
 
+> Every project below has a live demo. 👉 **[Browse them all on my portfolio site](https://kumarharsh-portfolio.netlify.app/)**
 
-### **💻 Software Development Projects**
+**Jump to:** [Research & Agents](#-research--multi-agent-ai) · [GenAI & NLP](#-generative-ai--nlp) · [Computer Vision](#-computer-vision) · [ML & Data Science](#-machine-learning--data-science) · [Data Engineering & BI](#-data-engineering--bi) · [Full-Stack & Software](#-full-stack--software)
 
-#### **1. Parking Lot Management System**
-**Tech:** Java, Spring Boot, MySQL, Data Structures & Algorithms, REST APIs  
-**Highlights:** 
-- Architected full-stack platform with HashMap for O(1) license plate lookups
-- Implemented PriorityQueue for optimal slot assignment and Graph algorithms for multi-level navigation
-- **Reduced vehicle retrieval time by 75%** through optimized system design
-- Built RESTful APIs for frontend-backend communication  
-**🔗 [Live Demo](https://car-management-front.onrender.com)**
+### 🌿 Research & Multi-Agent AI
 
+| Project | What I built | Links |
+|---|---|---|
+| **RAG-Enhanced Multi-Agent AI for Plant Disease Detection**<br/>*(M.Tech Dissertation, IIIT Bhopal)* | A no-code multi-agent framework on the **AgentX** platform with three LLM agents (**Biodiversity, Climate, Restoration**) in a sequential orchestration pipeline. The agents are grounded with **RAG** over FAO, ICAR-IIWBR, IMD, IUCN and GBIF sources, and use real-time **NASA POWER API** weather data. **90% disease-identification accuracy** in a pilot on wheat images (Stripe Rust, Fusarium Head Blight); full reports in about 3–4 minutes.<br/>`AgentX` `RAG` `LLM Agents` `NASA POWER API` | [📄 Dissertation](https://drive.google.com/file/d/1NamZLkaSBMUvx3ONG_7smWHqsh5R__x4/view?usp=drivesdk) · [🚀 Eco Analyzer App](https://eco-analyzer-66784065.base44.app/NewAnalysis) |
+| **Project Prakriti: Hybrid AI for Climate & Biodiversity Restoration** | Multi-agent system (Climate, Biodiversity, Restoration) for ecological planning, with data analysis and visualization for sustainability use cases.<br/>`Python` `Groq API` `IBM WatsonX` `Pandas` `Seaborn` `Matplotlib` | [📓 Kaggle Notebook](https://www.kaggle.com/code/kumarharsh001/project-prakriti-hybrid-ai-restoration) |
 
-#### **10. ML Studio Pro - Drag & Drop ML Platform**
-**Tech:** Python, Flask, Scikit-learn, JavaScript, Docker, Kubernetes  
-**Highlights:** 
-- Architected enterprise-grade ML platform with drag-drop interface for building ML pipelines
-- Implemented scalable backend handling 10GB datasets with 8+ algorithms and automated preprocessing
-- Reduced ML implementation time by 75% through workflow automation and intuitive UI  
-**🔗 [Live App](https://ml-studio-frontendin.onrender.com/)**
+### 🤖 Generative AI & NLP
 
+| Project | What I built | Links |
+|---|---|---|
+| **AI Resume ATS Scorer** | An applicant-tracking tool that ranks resumes against job descriptions using **semantic similarity** and keyword matching. Uses **Sentence Transformers (all-MiniLM-L6-v2)** and cosine similarity, with keyword-gap analysis, shortlist generation, PDF export and recruiter dashboards. Retrieval runs on a **Databricks SQL Warehouse**.<br/>`Python` `Sentence Transformers` `Databricks` `Streamlit` | [🚀 Live Demo](https://ats-resume-checking.streamlit.app/) |
+| **MultiAI Chatbot Platform** | Five domain-specific AI assistants (General, Health, Travel, News, E-commerce) powered by the **Gemini API**, with real-time chat, file processing and context-aware assistant switching.<br/>`Python` `FastAPI` `Gemini API` `React` `TypeScript` `Docker` | [🚀 Live Demo](https://nkzs-ql4h.vercel.app/) |
+| **AI QuizMaster** | Generates dynamic quizzes on any topic using the **Gemini API**, with real-time progress tracking and adaptive content.<br/>`JavaScript` `React` `Gemini API` `Vercel` | [🚀 Live Demo](https://quizgen-ktcc3021m-kumar-harshs-projects-1633cd03.vercel.app/) |
+| **Doctor Prescription Reader** | An **OCR + NER** pipeline that extracts patient, doctor, medicines, dosage and frequency from prescription images in **Bangla, Hindi and English**, and stores results in an Excel database for history tracking.<br/>`Python` `PaddleOCR` `spaCy NER` `Streamlit` | [🚀 Live Demo](https://doctor-prescriptionapp.streamlit.app/) |
+| **Global Connect: Multilingual Voice Platform** | A **voice-cloning and TTS** platform that preserves brand voice across languages, with multi-speaker meeting simulation for cross-language teams and a companion brand site.<br/>`Python` `Gradio` `Hugging Face Spaces` | [🚀 Live Demo](https://huggingface.co/spaces/Kumarharsh1/global-connect) · [🌐 Brand Site](https://labs.google.com/pomelli/website/8mDpbMJZWh48knlUPg34nd) |
 
-  #### **2.Stock Market Portfolio Dashboard**
-**Tech:** Next.js, TypeScript, Tailwind CSS, Node.js, Express  
-**Highlights:**  
-- Built a full‑stack portfolio dashboard displaying **real‑time stock data** for 30 companies across 8 sectors  
-- Automatic updates every 15 seconds with key metrics: CMP, P/E ratio, gains/losses, all with **color‑coded indicators**  
-- Designed responsive UI with sector grouping, expand/collapse functionality, and 11 structured data columns  
-- Integrated **Alpha Vantage** and **Twelve Data APIs** with fallback handling for reliability
+### 🖼️ Computer Vision
 
-**Deployment:**  
-- Backend hosted on **Render**  
-- Frontend deployed on **Vercel**  
+| Project | What I built | Links |
+|---|---|---|
+| **Doodle Recognizer** | A **PyTorch CNN** that classifies hand-drawn sketches across 20 categories, served by a **FastAPI** backend with image preprocessing, top-5 predictions, confidence scores, CORS and health checks. HTML5 Canvas frontend for drawing.<br/>`PyTorch` `CNN` `FastAPI` `Render` `Netlify` | [🚀 Live Demo](https://doodle1game.netlify.app/) |
+| **Argus Vision: Real-Time Object Detection** | 100% browser-based live webcam detection of **80+ object classes** using **YOLOv8 exported to ONNX**, with a custom NMS operator for clean, non-overlapping boxes and zero-infrastructure deployment.<br/>`JavaScript` `YOLOv8` `ONNX Runtime` | [🚀 Live Demo](https://object-detection12ww.netlify.app/) |
+| **PersonaMetrics: Age, Gender & Emotion Detection** | Real-time face detection, age/gender classification and 7-class emotion recognition, fully client-side. **SSD MobileNet** with 68-point landmarks for head-pose estimation, **30+ FPS** via WebGL.<br/>`JavaScript` `TensorFlow.js` `Face-API` | [🚀 Live Demo](https://kumarharshpersonmetrics.netlify.app) |
+| **EmotionSense AI: Real-Time Facial Recognition** | A **CNN** for 7-class emotion classification plus **YOLOv8** face detection for real-time analysis, with a web interface that streams live video.<br/>`Python` `CNN` `YOLOv8` `OpenCV` `TensorFlow` | [🚀 CNN Demo](https://frontend-emote-p9zc.vercel.app/) · [🚀 YOLO Demo](https://jlqas-n93u6yxpx-kumar-harshs-projects-1633cd03.vercel.app) |
+| **Object Detector AI** | A real-time object detection system for **80+ COCO classes** with live camera detection, FPS monitoring and confidence scores, optimized for web deployment.<br/>`Python` `FastAPI` `OpenCV` `React` | [🚀 Live Demo](https://hgjgjh-3jupt4bl3-kumar-harshs-projects-1633cd03.vercel.app/) |
+| **Warehouse Safety Monitor** | A browser-based warehouse safety monitoring app using a **WebGPU** and **WASM** backend.<br/>`WebGPU` `WASM` | [🚀 Live Demo](https://warehousewatch.netlify.app) |
 
-**🔗 [Live Demo](https://stock-market-portfolio-frontend-u4n1.onrender.com/)**
+### 📈 Machine Learning & Data Science
 
-#### **3. E-commerce Shopping Platform**
-**Tech:** React.js, Node.js, Express.js, MongoDB, Stripe API, JWT Authentication  
-**Highlights:** 
-- Built complete e-commerce platform with product catalog, shopping cart, and payment integration
-- Integrated Stripe payment gateway and secure JWT user authentication
-- Designed responsive UI/UX with React.js for cross-device compatibility  
-**🔗 [Live Shop](https://ecommercemyshopkumarharsh.netlify.app/)**
+| Project | What I built | Links |
+|---|---|---|
+| **Payment Transaction Fraud Detection** | A **Random Forest** classifier on a highly **imbalanced** dataset: **0.95 precision, 0.81 recall, 0.88 F1** on the fraud class across 314K test transactions. Includes feature-importance analysis and a real-time prediction app.<br/>`Python` `Scikit-learn` `Streamlit` | [🚀 Live Demo](https://fraud-detection-app-padv6u3p7gtqrehhjzv7dn.streamlit.app/) |
+| **Credit Risk & Loan Default Prediction** | A predictive model for credit risk and loan default using **CatBoost** and Scikit-learn, deployed as an interactive app.<br/>`Python` `Pandas` `NumPy` `Scikit-learn` `CatBoost` `Streamlit` | [🚀 Live Demo](https://credit-risk-prediction-d7xbr33odnbprkgh4ycnwv.streamlit.app/) |
+| **A/B Test Analysis: Mobile Game Retention** | Analysed an A/B test on **90K players** with Snowflake SQL and Python: SRM check, two-proportion z-tests, Holm correction, bootstrap and Bayesian comparison. Found a significant **0.82 pp drop in 7-day retention** (95% CI: −1.33 to −0.31, p ≈ 0.002) and recommended keeping the gate at level 30. Built a Streamlit app with a power calculator.<br/>`Snowflake SQL` `SciPy` `Statsmodels` `Streamlit` | [🚀 Live Demo](https://cookie-cats-ab-test-jaeptcrrgln5bnyywx6gv6.streamlit.app/) |
+| **Veg-Mandi: Crop Price Forecasting** | A forecasting system for agri commodities on 2+ years of real mandi price data, served by **FastAPI** (`/forecast` N-day horizon, `/healthz`) and validated with a **backtesting pipeline** (MAE, RMSE, MAPE).<br/>`Python` `Scikit-learn` `FastAPI` `Render` `Netlify` | [🚀 Live Demo](https://vegmandi.netlify.app/) |
+| **Data Analyzer** | An automated data-analysis app: upload a CSV/Excel file and get cleaning, validation, visualization and insights in one workflow. Configurable cleaning pipeline (duplicates, missing values, IQR/Z-score outliers, type detection) with before/after comparison, cleaning log and custom validation rules; interactive **Plotly** charts and CSV/Excel export.<br/>`Python` `Pandas` `Plotly` `Streamlit` | [🚀 Live Demo](https://data-analyst-hj4qes8wu8sx7dtqgwngka.streamlit.app/) |
+| **ML Studio Pro: Enterprise ML Platform** | A no-code ML platform that cleans CSV/Excel data (up to **10GB**, in under 2 minutes), trains **8+ algorithms** with live accuracy/precision/recall/F1, and offers a single/batch prediction API with version tracking and 6-page PDF reports.<br/>`Python` `Flask` `Scikit-learn` `JavaScript` | [🚀 Live App](https://ml-studio-frontendin.onrender.com/) |
+| **Stock Market Signal Analyzer** | A trading analysis app with technical indicators (**VWAP, EMA, RSI, Bollinger Bands**), live candlestick charts and buy/sell signal interpretation. Also published a candlestick-pattern dataset on Kaggle.<br/>`Python` `Pandas` `mplfinance` `TA-Lib` `Streamlit` | [🚀 Live App](https://stock-market-predictor-4dp8c29i7nr5ebrebp28yt.streamlit.app/) · [📊 Kaggle Dataset](https://www.kaggle.com/datasets/kumarharsh001/stock-market-data) |
+| **Diabetes Prediction Web App** | A full-stack healthcare app for real-time diabetes prediction with a login-protected interface (**JWT authentication**) and an ML-powered backend.<br/>`React` `Python` `Streamlit` `JWT` `Docker` | [🚀 Live App](https://6890c6b0ddf903296517c592--diabetescheckapp.netlify.app/) |
 
-#### **4. My Portfolio Website**
-**Tech:** React.js, Node.js, Express.js, MongoDB, CSS3, JavaScript, Vercel  
-**Highlights:** 
-- Personal portfolio showcasing projects and skills with modern web technologies
-- Features responsive design, smooth animations, and dynamic content rendering
-- Optimized for performance and SEO  
-**🔗 [Live Website](https://my-portfolio-umber-theta-84.vercel.app/)**
-### **🤖 Generative AI & NLP Projects**
+### 📊 Data Engineering & BI
 
-#### **5. MultiAI Chatbot Platform**
-**Tech:** Python, FastAPI, Gemini API, React, TypeScript, Docker  
-**Highlights:** 
-- Engineered 5 domain-specific AI assistants (General, Health, Travel, News, E-commerce)
-- Built scalable microservices architecture with real-time chat and file processing
-- Implemented context-aware response system with dynamic assistant switching  
-**🔗 [Live Demo](https://nkzs-ql4h.vercel.app/) | [GitHub](https://github.com/Kumarharsh1)**
+| Project | What I built | Links |
+|---|---|---|
+| **Patient Data Intelligence Platform** | A **star-schema data warehouse** for chronic disease management with ETL pipelines over large healthcare datasets across Indian states, and multi-page **Power BI** dashboards for hospital distribution and patient risk profiling.<br/>`SQL` `Power BI` `DAX` `ETL` `Data Warehousing` | [📊 Dashboard](https://app.powerbi.com/links/t2WBUKU8to) · [💻 Code](https://github.com/Kumarharsh1/Patient-care-warehouse) |
+| **Google Play Store Analytics** | Big-data analysis of the Google Play Store dataset: top-reviewed apps, install trends and category distribution, using **PySpark** on **Databricks** with SQL.<br/>`PySpark` `Databricks` `SQL` | [📓 Notebook](https://dbc-76eeb22e-caa7.cloud.databricks.com/editor/notebooks/3764232284622711) |
+| **Population Dashboard** | An interactive **Tableau** dashboard ranking capital cities by population, with filters, drill-down and dynamic visuals for comparative demographic analysis.<br/>`Tableau` `Data Visualization` | [📊 Dashboard](https://prod-apsoutheast-b.online.tableau.com/t/kh949118-4446c37376/authoring/Population/Sheet1) |
 
-#### **6. AI QuizMaster - Dynamic Quiz Generator**
-**Tech:** JavaScript, React, Gemini API, Vercel  
-**Highlights:** 
-- Frontend application generating dynamic quizzes on any user-provided topic
-- Integrated Google Gemini API with secure client-side API handling
-- Real-time progress tracking and adaptive content generation  
-**🔗 [Live Demo](https://quizgen-ktcc3021m-kumar-harshs-projects-1633cd03.vercel.app/)**
+### 💻 Full-Stack & Software
 
-#### **7. Project Prakriti – Hybrid AI for Climate & Biodiversity Restoration**
-**Tech:** Python, Groq API, IBM WatsonX, Pandas, Seaborn, Matplotlib  
-**Highlights:** 
-- AI-powered multi-agent system (Climate, Biodiversity, Restoration) for ecological planning
-- Advanced data analysis and visualization for sustainability applications  
-**🔗 [Kaggle Notebook](https://www.kaggle.com/code/kumarharsh001/project-prakriti-hybrid-ai-restoration)**
+| Project | What I built | Links |
+|---|---|---|
+| **Parking Lot Management System** | A full-stack system using a **HashMap** for O(1) lookups, **heap-based** slot allocation and **DP** fee optimization, with REST APIs, a live slot-tracking dashboard and a fault-tolerant backend with automatic local-storage failover.<br/>`Java` `Spring Boot` `MySQL` `JavaScript` | [🚀 Live Demo](https://car-management-front.onrender.com) |
+| **FinanceTrack Pro: Market & Portfolio Dashboard** | A live dashboard tracking and trading **20+ assets** (crypto, metals, Indian and global stocks), auto-updating every 5 seconds, with portfolio building, P&L and order history.<br/>`HTML` `CSS` `JavaScript` `APIs` | [🚀 Live Demo](https://stock-market-portfolio-frontend-u4n1.onrender.com) |
+| **E-commerce Shopping Platform** | A complete store with product catalog, cart and **Stripe** payments, secured with **JWT** authentication and a responsive UI.<br/>`React` `Node.js` `Express` `MongoDB` `Stripe API` | [🚀 Live Shop](https://ecommercemyshopkumarharsh.netlify.app/) |
+| **Portfolio Website** | A personal portfolio with responsive design, smooth animations and dynamic content.<br/>`React` `Node.js` `Express` `MongoDB` `Vercel` | [🚀 Live Website](https://my-portfolio-umber-theta-84.vercel.app/) |
+| **Turbo Racer: Browser Car Racing Game** | A 2D racing game built from scratch on HTML5 Canvas with real-time physics, procedural obstacle and pickup spawning, collision detection, a difficulty curve and a live speedometer and reward system.<br/>`JavaScript` `HTML5 Canvas` `Netlify` | [🎮 Play](https://rad-horse-493410.netlify.app) |
 
 ---
 
-### **🖼️ Computer Vision Projects**
+## 💼 Experience
 
-#### **8. EmotionSense AI - Real-time Facial Recognition**
-**Tech:** Python, CNN, YOLOv8, OpenCV, TensorFlow, HTML5 Canvas  
-**Highlights:** 
-- Engineered CNN-based deep learning model for 7-class emotion classification
-- Implemented YOLOv8 for real-time face detection at 30 FPS with confidence scoring
-- Built web interface with live video streaming and analysis  
-**🔗 [CNN Demo](https://frontend-emote-p9zc.vercel.app/) | [YOLO Demo](https://jlqas-n93u6yxpx-kumar-harshs-projects-1633cd03.vercel.app)**
-
-#### **9. Object Detector AI**
-**Tech:** Python, FastAPI, COCO Dataset, OpenCV, React  
-**Highlights:** 
-- Developed real-time object detection system supporting 80+ COCO classes
-- Integrated live camera detection with FPS monitoring and confidence scoring
-- Optimized for web deployment with responsive design and low-latency performance  
-**🔗 [Live Demo](https://hgjgjh-3jupt4bl3-kumar-harshs-projects-1633cd03.vercel.app/)**
+**Design Engineer** · Larsen & Toubro Energy Hydrocarbon, Surat · *Jul 2023 – Jun 2024*
+- Supported structural analysis and design of offshore structures using **STAAD Pro**
+- Prepared and reviewed engineering drawings and 3D models in **Tekla, SolidWorks and AutoCAD**
+- Checked project records, material specifications and joint-connection details for consistency, and resolved discrepancies with cross-functional engineering teams
+- Maintained clear technical documentation for offshore project deliverables
 
 ---
 
-### **📈 Data Science & ML Engineering Projects**
+## 🎓 Education
 
-#### **10. ML Studio Pro - Drag & Drop ML Platform**
-**Tech:** Python, Flask, Scikit-learn, JavaScript, Docker, Kubernetes  
-**Highlights:** 
-- Architected enterprise-grade ML platform with drag-drop interface for building ML pipelines
-- Implemented scalable backend handling 10GB datasets with 8+ algorithms and automated preprocessing
-- Reduced ML implementation time by 75% through workflow automation and intuitive UI  
-**🔗 [Live App](https://ml-studio-frontendin.onrender.com/)**
-
-#### **11. Stock Market Signal Analyzer**
-**Tech:** Python, Pandas, mplfinance, Streamlit, TA-Lib  
-**Highlights:** 
-- Developed trading platform with technical indicators (VWAP, EMA, RSI, Bollinger Bands)
-- Implemented real-time candlestick visualization and buy/sell signal interpretation
-- Created dataset on Kaggle for candlestick pattern analysis  
-**🔗 [Live App](https://stock-market-predictor-4dp8c29i7nr5ebrebp28yt.streamlit.app/) | [Dataset](https://www.kaggle.com/datasets/kumarharsh001/stock-market-data)**
-
-#### **12. Fraud Detection Application**
-**Tech:** Python, Streamlit, Scikit-Learn, Docker  
-**Highlights:** 
-- Built web application with pre-trained ML model for real-time transaction classification
-- Implemented risk assessment workflows and secure deployment architecture
-- Created interactive visualizations for fraud pattern analysis and detection metrics  
-**🔗 [Live Demo](https://fraud-detection-app-padv6u3p7gtqrehhjzv7dn.streamlit.app/)**
-
-#### **13. Diabetes Prediction Web App**
-**Tech:** React.js, Python, Streamlit, JWT Authentication, Docker  
-**Highlights:** 
-- Developed full-stack healthcare application for real-time diabetes prediction
-- Implemented secure login-protected interface with JWT authentication
-- Created ML-powered backend with React frontend for seamless user experience  
-**🔗 [Live App](https://6890c6b0ddf903296517c592--diabetescheckapp.netlify.app/)**
+| Degree | Institute | CGPA | Years |
+|---|---|---|---|
+| **M.Tech in Data Science** | Indian Institute of Information Technology, Bhopal | 8.38 | 2024 – 2026 |
+| **B.Tech in Mechanical Engineering** | Birsa Institute of Technology Sindri, Dhanbad | 8.55 | 2019 – 2023 |
 
 ---
 
+## 📜 Certifications & Achievements
 
-### **📊 Data Engineering & BI Projects**
-
-#### **14. Patient Data Intelligence Platform**
-**Tech:** SQL, Power BI, DAX, ETL, Data Warehousing, Star Schema  
-**Highlights:** 
-- Designed star schema data warehouse for chronic disease management
-- Developed multi-page Power BI dashboards for hospital distribution and patient risk profiling
-- Created ETL pipelines processing large-scale healthcare datasets across Indian states  
-**🔗 [Dashboard](https://app.powerbi.com/links/t2WBUKU8to) | [Code](https://github.com/Kumarharsh1/Patient-care-warehouse)**
-
-#### **15. Google Play Store Analytics**
-**Tech:** PySpark, Databricks, SQL, Big Data Analytics, Hadoop  
-**Highlights:** 
-- Conducted big-data analysis on Google Play Store dataset using PySpark
-- Identified top-reviewed applications, installation trends, and category distribution
-- Leveraged Databricks for scalable processing and SQL for structured analytics  
-**🔗 [Notebook](https://dbc-76eeb22e-caa7.cloud.databricks.com/editor/notebooks/3764232284622711)**
-
-#### **16. Population Dashboard - Tableau**
-**Tech:** Tableau, Data Visualization, ETL  
-**Highlights:** 
-- Created interactive Tableau dashboard ranking capital cities by population
-- Implemented advanced filters, drill-down capabilities, and dynamic visualizations
-- Designed for comparative analysis and demographic trend exploration  
-**🔗 [Dashboard](https://prod-apsoutheast-b.online.tableau.com/t/kh949118-4446c37376/authoring/Population/Sheet1)**
-
----
-
-### **🌿 Research & Innovation Projects**
-
-#### **17. Eco Analyzer (Master's Thesis Research)**
-**Tech:** Multi-Agent AI, AgentX, Python, Streamlit, FastAPI  
-**Highlights:** 
-- Developed custom multi-agent system for ecological research and plant disease detection
-- Integrated three specialized agents: Biodiversity, Climate, and Restoration Analysts
-- Created pipeline automation for end-to-end ecological insights and planning  
-**🔗 [Live App](https://eco-analyzer-66784065.base44.app/NewAnalysis)**
-
----
-
-## 💼 Professional Experience
-
-### **Larsen & Toubro Hydrocarbon Energy** | *Data Analyst – Structural Domain* (Jul 2023 – Jun 2024)
-- Analyzed structural datasets for offshore oil & gas projects, ensuring compliance with industry standards
-- Validated joint/connection data using MS Excel and Staad Pro, **reducing design errors by 15%**
-- Collaborated with engineering teams on **ARAMCO (Saudi Arabia)** and **LINDE (Australia)** projects
-- Optimized design workflows using AutoCAD, Tekla, and Staad Pro for large-scale energy projects
-
----
-
-## 📜 Certifications
-
-- **Data Structures & Algorithms** - UC San Diego (**95.66%**)
-- **Google Data Analytics Professional Certificate**
-- **Microsoft Azure Fundamentals (AZ-900)**
-- **Data Visualization & Analysis with R**
-- **NPTEL Solid Mechanics** - Silver Medalist
-- **ISRO Remote Sensing Technology** - IIRS Dehradun
-
+- 🎓 **Data Structures & Algorithms**, UC San Diego: **95.66%** · [Verify](https://coursera.org/share/df7f5a084db209444afef88f4924624d)
+- 📊 **Google Data Analytics Certificate** · [Verify](https://coursera.org/share/3bbfc6595444a5dcc752862dea466f56)
+- ☁️ **Microsoft Azure Fundamentals (AZ-900)** · [Verify](https://coursera.org/account/accomplishments/verify/9WRE63K5ENE3)
+- 📈 **Power BI Certification**, Simplilearn · [Verify](https://simpli-web.app.link/e/dbGbR1Vom1b)
+- 📈 **Data Analytics**, Simplilearn · [Verify](https://simpli-web.app.link/e/pXwyNEtql1b)
+- 🤖 **Qualcomm AI Technical Foundation** · [Verify](https://www.credly.com/badges/85fef681-da46-4fa3-8029-6fbfa38541fd/linked_in_profile)
+- 📉 **Data Visualization & Analysis with R** · [Verify](https://coursera.org/share/b6d6eb38c126bf47cccbee5cfa4d0d49)
+- 🗣️ **EF SET English Certificate**: 71/100 (C2 Proficient) · [Verify](https://cert.efset.org/en/tPmcfw)
+- 🛰️ **ISRO / IIRS Remote Sensing Workshop**, Dehradun · [Certificate](https://drive.google.com/file/d/1MosQwaTo6_HiVN8eX5WeXAEXqW-Xj3pA/view)
+- 🥈 **Silver Medalist**, NPTEL Solid Mechanics
+- 🥇 **City Rank 1**, National Science Olympiad (Class 10) and International Math Olympiad (Class 9 & 10)
+- 🏸 **1st position**, District-Level Badminton Championship
+- 🤝 **IBM Agentic AI Hackathon** participant · **SELP by TEQIP-III** · **Concetto-19**, IIT (ISM) Dhanbad Tech Fest
 
 ---
 
 ## 📈 GitHub Stats
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Kumarharsh1&show_icons=true&theme=radical&count_private=true" alt="GitHub Stats" height="180"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kumarharsh1&layout=compact&theme=radical" alt="Top Languages" height="180"/>
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Kumarharsh1&theme=radical" alt="GitHub Streak" height="180"/>
-</p>
+<img src="https://github-readme-stats.vercel.app/api?username=Kumarharsh1&show_icons=true&theme=radical&hide_border=true" alt="GitHub Stats" height="180"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kumarharsh1&layout=compact&theme=radical&hide_border=true" alt="Top Languages" height="180"/>
 
----
+<img src="https://streak-stats.demolab.com/?user=Kumarharsh1&theme=radical&hide_border=true" alt="GitHub Streak" height="170"/>
 
-## 📫 Connect With Me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kumar-harsh-6ab195241)
-[![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/datasets/kumarharsh001/stock-market-data-for-candlestick-analysis)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/kumarharsh11/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Kumarharsh1)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kh949118@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=about.me&logoColor=white)](https://my-portfolio-umber-theta-84.vercel.app/)
+</div>
 
 ---
 
-> **"Learning never exhausts the mind." – Leonardo da Vinci**
+## 🔭 Currently Exploring
+
+- Agentic AI, LLM orchestration and RAG pipelines
+- Computer vision for real-world applications
+- Turning ML experiments into reliable, deployed APIs
 
 ---
 
-### 📊 **Visitor Count**
-![Visitor Count](https://komarev.com/ghpvc/?username=Kumarharsh1&color=blue)
+<div align="center">
 
-⭐ **Star repositories you find interesting! Let's build something amazing together!**
+### 📫 Let's Connect
 
----
-## 🔍 What I'm Currently Working On
-- Building **scalable microservices architectures** for AI applications
-- Enhancing **Multi-Agent AI systems** with advanced orchestration
-- Developing **production-ready MLOps pipelines** with CI/CD
-- Contributing to **open-source software projects**
-- Preparing research publications in **AI for Sustainability**
+I'm looking for **Data Scientist, ML Engineer, AI Engineer and Data Analyst** roles, remote or on-site, in India or abroad.
 
-**Open to collaborations on innovative software engineering & AI projects!**
+[![Email](https://img.shields.io/badge/Email-kh949118%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kh949118@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kumar-harsh-6ab195241)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-2C5364?style=for-the-badge&logo=netlify&logoColor=white)](https://kumarharsh-portfolio.netlify.app/)
+
+![Visitor Count](https://komarev.com/ghpvc/?username=Kumarharsh1&color=2C7BE5&style=flat-square)
+
+*"Learning never exhausts the mind." — Leonardo da Vinci*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=110&section=footer" width="100%" alt=""/>
+
+</div>
