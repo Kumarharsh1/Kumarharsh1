@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Kumar%20Harsh&fontSize=56&fontColor=ffffff&animation=twinkling&fontAlignY=36&desc=Data%20Scientist%20%7C%20AI%20%26%20ML%20Engineer%20%7C%20Full-Stack%20Developer&descSize=20&descAlignY=58" alt="Kumar Harsh" width="100%"/>
+type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Kumar%20Harsh&fontSize=56&fontColor=ffffff&animation=twinkling&fontAlignY=36&desc=Data%20Scientist%20%7C%20AI%20%26%20ML%20Engineer%20%7C%20Full-Stack%20Developer&descSize=20&descAlignY=58" alt="Kumar Harsh" width="100%"/>
 
 <img src="assets/hero.svg" alt="Kumar Harsh, Data Scientist, AI and ML Engineer, with rotating 3D objects" width="100%"/>
 
