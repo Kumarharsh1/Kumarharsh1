@@ -16,7 +16,7 @@
 
 ![Open to work](https://img.shields.io/badge/Open%20to%20work-Data%20Scientist%20%7C%20ML%20Engineer%20%7C%20AI%20Engineer%20%7C%20Data%20Analyst-brightgreen?style=flat-square)
 
-<img src="assets/stats.svg" alt="25+ live projects, 90% wheat disease accuracy, 0.88 F1 on fraud class, 80+ object classes" width="100%"/>
+<img src="assets/stats.svg" alt="50+ live projects, 90% wheat disease accuracy, 0.88 F1 on fraud class, 80+ object classes" width="100%"/>
 
 <img src="assets/divider.svg" alt="" width="100%"/>
 
