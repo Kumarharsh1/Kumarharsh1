@@ -182,7 +182,7 @@ I'm a **Data Scientist and AI/ML engineer** with an **M.Tech in Data Science fro
 <div align="center"><img src="assets/b-certs.svg" alt="Certifications and Achievements" width="100%"/></div>
 
 - **AWS Cloud Practitioner Essentials Day**, AWS Training and Certification (Jul 2022) · [Verify](https://drive.google.com/file/d/1VdYTt1GLthxlu_7pr9DDMm1jLtOz3bIp/view?usp=drivesdk)
-- **AWS DeepRacer Student's League India 2022** (Participation) · [Verify](https://drive.google.com/file/d/1GMn0KRfduxlZyqV0tgr-3z81I6fnaCOn/view?usp=drivesdk)
+- **AWS DeepRacer Student's League India 2022**  · [Verify](https://drive.google.com/file/d/1GMn0KRfduxlZyqV0tgr-3z81I6fnaCOn/view?usp=drivesdk)
 - **Data Structures & Algorithms**, UC San Diego: **95.66%** · [Verify](https://coursera.org/share/df7f5a084db209444afef88f4924624d)
 - **Google Data Analytics Certificate** · [Verify](https://coursera.org/share/3bbfc6595444a5dcc752862dea466f56)
 - **Microsoft Azure Fundamentals (AZ-900)** · [Verify](https://coursera.org/account/accomplishments/verify/9WRE63K5ENE3)
