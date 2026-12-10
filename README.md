@@ -199,20 +199,32 @@ I'm a **Data Scientist and AI/ML engineer** with an **M.Tech in Data Science fro
 
 ---
 
-<div align="center"><img src="assets/b-stats.svg" alt="GitHub Stats" width="100%"/></div>
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Kumarharsh1&show_icons=true&theme=radical&hide_border=true" alt="GitHub Stats" height="180"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kumarharsh1&layout=compact&theme=radical&hide_border=true" alt="Top Languages" height="180"/>
+  <img src="assets/b-stats.svg" alt="GitHub Stats" width="100%"/>
 
-<img src="https://streak-stats.demolab.com/?user=Kumarharsh1&theme=radical&hide_border=true" alt="GitHub Streak" height="170"/>
+  <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Kumarharsh1&bg_color=0f2027&color=7fd0ff&line=2c7be5&point=ffffff&area=true&hide_border=true" alt="Contribution activity graph" width="100%"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=Kumarharsh1&show_icons=true&theme=radical&hide_border=true" alt="GitHub Stats" height="180"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kumarharsh1&layout=compact&theme=radical&hide_border=true" alt="Top Languages" height="180"/>
 
-<img src="https://raw.githubusercontent.com/Kumarharsh1/Kumarharsh1/output/github-snake-dark.svg" alt="Animated snake eating my contribution graph" width="100%"/>
+  <br/><br/>
+
+  <img src="https://streak-stats.demolab.com/?user=Kumarharsh1&theme=radical&hide_border=true" alt="GitHub Streak" height="170"/>
+
+  <br/><br/>
+
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Kumarharsh1&bg_color=0f2027&color=7fd0ff&line=2c7be5&point=ffffff&area=true&hide_border=true" alt="Contribution Activity Graph" width="100%"/>
+
+  <br/><br/>
+
+  <img src="https://raw.githubusercontent.com/Kumarharsh1/Kumarharsh1/output/github-snake-dark.svg" alt="Contribution Snake" width="100%"/>
 
 </div>
+
+---
+
 
 ---
 
