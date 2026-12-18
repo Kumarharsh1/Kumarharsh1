@@ -12,7 +12,7 @@ type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=K
 [![Portfolio](https://img.shields.io/badge/Portfolio-All%20Live%20Demos-2C5364?style=for-the-badge&logo=netlify&logoColor=white)](https://kumarharsh-portfolio.netlify.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kumar-harsh-6ab195241)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kh949118@gmail.com)
-[![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/kumarharsh001)
+[![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/kumarharsh11)
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/kumarharsh11/)
 
 ![Open to work](https://img.shields.io/badge/Open%20to%20work-Data%20Scientist%20%7C%20ML%20Engineer%20%7C%20AI%20Engineer%20%7C%20Data%20Analyst-brightgreen?style=flat-square)
