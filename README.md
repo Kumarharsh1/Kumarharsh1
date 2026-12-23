@@ -158,6 +158,7 @@ I'm a **Data Scientist and AI/ML engineer** with an **M.Tech in Data Science fro
 | **E-commerce Shopping Platform** | A complete store with product catalog, cart and **Stripe** payments, secured with **JWT** authentication and a responsive UI.<br/>`React` `Node.js` `Express` `MongoDB` `Stripe API` | [Live Shop](https://ecommercemyshopkumarharsh.netlify.app/) |
 | **Portfolio Website** | A personal portfolio with responsive design, smooth animations and dynamic content.<br/>`React` `Node.js` `Express` `MongoDB` `Vercel` | [Live Website](https://my-portfolio-umber-theta-84.vercel.app/) |
 | **Turbo Racer: Browser Car Racing Game** | A 2D racing game built from scratch on HTML5 Canvas with real-time physics, procedural obstacle and pickup spawning, collision detection, a difficulty curve and a live speedometer and reward system.<br/>`JavaScript` `HTML5 Canvas` `Netlify` | [Play](https://rad-horse-493410.netlify.app) |
+| **UNO Party: Real-Time Multiplayer Card Game** | A 2–4 player online card game with room codes, live turn sync over **WebSockets** and **reconnection** that restores a player's seat and cards after a refresh or network drop. The server validates every move and hides opponents' cards. Includes **JWT** login, a MongoDB leaderboard, a kid-friendly animated UI and a Python game simulator with a **Q-learning** agent.<br/>`React` `Node.js` `Socket.io` `MongoDB` `Python` `Render` `Netlify` | [Live Demo](https://uno-kumarharsh.netlify.app) · [Code](https://github.com/Kumarharsh1/UNO-Website) |
 
 ---
 
